@@ -1,19 +1,17 @@
-# cv
+# CW
 
 a collection of laboratory projects in computer vision and deep learning, covering image processing, neural networks, object detection, image segmentation, image classification, and generative models
 
-## lw
+## LW
 
-### NumPy and OpenCV
+### LW1 - numpy and opencv
 NumPy array generation and operations  
 Object detection using OpenCV  
 Custom implementation of `rectangle` using NumPy
 
-### image processing
-Implementation of image processing algorithms from scratch using NumPy:
-
-RGB → HSV  
-RGB → HSL  
+### LW2 - image processing
+RGB -> HSV  
+RGB -> HSL  
 Image blending  
 Thresholding  
 Adaptive Gaussian thresholding  
@@ -24,7 +22,7 @@ Sobel filter
 Histogram equalization  
 Comparison with OpenCV
 
-### neural networks
+### LW3 - neural networks
 Fully connected neural network  
 ReLU and Sigmoid activation functions  
 Regularization  
@@ -33,7 +31,7 @@ CNN
 Visualization of intermediate activations  
 Training and evaluation
 
-### car color classification
+### LW4 - car color classification
 Transfer Learning  
 Pretrained models  
 Custom CNN trained from scratch  
@@ -41,21 +39,21 @@ Car color classification
 F1-macro evaluation  
 Model comparison
 
-### license plate detection
+### LW5 - license plate detection
 Object detection  
 License plate detection  
 Model training and fine-tuning  
 IoU, Precision, Recall and mAP  
 Testing on real street images
 
-### road sign segmentation
+### LW6 - road sign segmentation
 Image segmentation  
 Road sign segmentation  
 Model training and fine-tuning  
 IoU, Precision, Recall and L2  
 Testing on real street images
 
-### face generation
+### LW7 - face generation
 GAN implementation from scratch  
 Unconditional face generation  
 Conditional GAN  
